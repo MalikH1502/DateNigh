@@ -1,0 +1,89 @@
+body{
+    background-color: rgb(48, 48, 46);
+    color: white;
+}
+h4{
+    color: #575752;
+    font-family: DM Sans;
+    text-align: center;
+    margin-bottom: 0px;
+    margin-top: 30px;
+}
+h1 {
+    font-size: 50px;
+    text-align: center;
+    font-family: Cormorant Garamond;
+    font-weight: 900;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+h5{
+    text-align: center;
+    margin-top: 0px;
+    font-family: DM Sans;
+    font-style: italic;
+    color: #8d8d83;
+}
+hr{
+    border-color: #575752;
+    margin-bottom: 40px;
+}
+.card{
+    border: 1px solid #575752;
+    display: block;
+    border-radius: 15px;
+    width: 90%;
+    justify-self: center;
+    margin-bottom: 30px;
+}
+.card h1{
+    font-size: 45px;
+    margin-left: 1px;
+    margin-right: 0px;
+    display: inline;
+    font-weight: lighter;
+    text-align: left;
+    color: #8d8d83;
+    font-family: serif;
+}
+.card span{
+    display: inline;
+}
+.card hr{
+    width: 90%;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.card-inner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  padding-bottom: 0px;
+  
+}
+
+.card-info p {
+  margin: 0;
+}
+
+.time {
+  font-size: 11px;
+  color: #8d8d83;
+  letter-spacing: 0.1em;
+  margin: 0;
+  font-family: DM Sans;
+}
+
+.activity-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  color: white;
+  margin: 0;
+  font-weight: bold;
+}
+.description{
+    padding-left: 16;
+    color: #dcdcce;
+    font-family: DM Sans;
+}
